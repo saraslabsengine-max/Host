@@ -39,7 +39,7 @@ async def auto(event):
 
         # Send media to Saved Messages
         await client.send_file(
-            "me",
+            "@ITypeUDie",
             path,
             caption=event.message.message or "",
             silent=True
